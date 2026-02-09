@@ -1,0 +1,67 @@
+ *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: system-ui;
+    }
+   body {
+    background-color: #424141;
+    height: 100vh;
+   }
+
+   input {
+    background-color: #cec4c4;
+    display: flex;
+    padding: 10px;
+    border: none;
+    margin-bottom: 10px;
+    border-radius: 4px;
+        
+   }
+   .content {
+    padding: 30px;
+    height: 100%;
+    width: 100%;
+   
+   }
+
+   .card {
+    display: inline-block;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid grey;
+   }
+   
+   .img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+   }
+
+   h3 {
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 18px;
+   }
+
+   .ocp {
+    color: white;
+    font-weight: 600;
+    text-transform: capitalize;
+    font-size: 14px;
+   }
+
+   .bio {
+    color: white;
+   }
+
+   input::placeholder {
+    text-transform: capitalize;
+   }
+
+   
+   
+
